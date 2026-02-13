@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<div class="container">
+      <div class="box">
+        <h2>SIMPLE QUIZ APP:</h2>
+        <hr />
+        <hr />
+        <br>
+
+        <div id="question">
+          <h3>Question Goes Here:</h3>
+        </div>
+     <br>
+        <div id="answer-buttons">
+          <button class="btn" id="option1" onclick="checkAnswer(this)">Answer 1</button>
+          <button class="btn" id="option2" onclick="checkAnswer(this)">Answer 2</button>
+          <button class="btn" id="option3" onclick="checkAnswer(this)">Answer 3</button>
+          <button class="btn" id="option4" onclick="checkAnswer(this)">Answer 4</button>
+        </div>
+        <button id="nextbtn" onclick="nextQuestion()">Next</button>
+      </div>
+
+      <div >
+      <img src="curve-arrow.png" alt="" class="arow">
+      
+      <h1 style="  color: white;  font-weight: 600; font-family: Arial, Helvetica; font-size: 70px; letter-spacing: 1px; "> <span id="quizz">QUIZ </span> APP</h1>   
+      <span style=" margin-top: 5px; display: block;   background-color:white; color: red;  font-size: 30px; word-spacing: 1px; border-radius: 3px; padding: 5px 10px; font-weight: 500; font-family: Arial, Helvetica;">HTML, CSS & Javascript</span>
+      </div>
+</div>
+
+
+
+
+
+
+
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.9.0/firebase-app.js";
+  import { getDatabase } from "https://www.gstatic.com/firebasejs/12.9.0/firebase-database.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyAIUquaXpb-8we0LxlBv5daXUVj2MmtJ6o",
+    authDomain: "fmpquizapp-8dad5.firebaseapp.com",
+    projectId: "fmpquizapp-8dad5",
+    storageBucket: "fmpquizapp-8dad5.firebasestorage.app",
+    messagingSenderId: "130857361301",
+    appId: "1:130857361301:web:02a1afff598b16229d209c"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const db =  getDatabase(app)
+
+  window.db = db;
+</script>
+
+
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
